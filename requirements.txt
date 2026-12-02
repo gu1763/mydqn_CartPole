@@ -1,0 +1,17 @@
+# 本项目在 Python 3.12.10 上测试通过，依赖版本如下。
+# 安装：
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
+
+# --- 环境与算法 ---
+torch>=2.0
+numpy>=1.24
+
+# --- 强化学习环境 ---
+# classic-control: CartPole 等经典控制环境（会装 pygame-ce 用于渲染）
+# box2d: LunarLander 的物理引擎，不加这个 LunarLander 会报 DependencyNotInstalled
+gymnasium[classic-control,box2d]>=0.29
+
+# --- 可视化与录屏 ---
+matplotlib>=3.7
+imageio>=2.31

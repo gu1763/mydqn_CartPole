@@ -1,0 +1,407 @@
+[
+  {
+    "n_episodes": 200,
+    "last10_mean": 171.5,
+    "last100_mean": 199.55,
+    "last100_std": 187.17,
+    "best_window10": 500.0,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.001,
+      "batch_size": 32,
+      "target_update": 50
+    },
+    "seed": 0,
+    "seconds": 53.5
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 193.1,
+    "last100_mean": 419.53,
+    "last100_std": 125.08,
+    "best_window10": 500.0,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.001,
+      "batch_size": 32,
+      "target_update": 100
+    },
+    "seed": 0,
+    "seconds": 75.8
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 120.9,
+    "last100_mean": 142.82,
+    "last100_std": 106.06,
+    "best_window10": 302.7,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.001,
+      "batch_size": 32,
+      "target_update": 200
+    },
+    "seed": 0,
+    "seconds": 33.5
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 408.4,
+    "last100_mean": 416.67,
+    "last100_std": 112.56,
+    "best_window10": 500.0,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.001,
+      "batch_size": 64,
+      "target_update": 50
+    },
+    "seed": 0,
+    "seconds": 84.7
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 157.3,
+    "last100_mean": 263.0,
+    "last100_std": 184.37,
+    "best_window10": 500.0,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.001,
+      "batch_size": 64,
+      "target_update": 100
+    },
+    "seed": 0,
+    "seconds": 72.2
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 283.6,
+    "last100_mean": 337.55,
+    "last100_std": 133.35,
+    "best_window10": 484.3,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.001,
+      "batch_size": 64,
+      "target_update": 200
+    },
+    "seed": 0,
+    "seconds": 75.2
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 455.4,
+    "last100_mean": 389.09,
+    "last100_std": 153.1,
+    "best_window10": 500.0,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.001,
+      "batch_size": 128,
+      "target_update": 50
+    },
+    "seed": 0,
+    "seconds": 96.8
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 500.0,
+    "last100_mean": 449.19,
+    "last100_std": 101.7,
+    "best_window10": 500.0,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.001,
+      "batch_size": 128,
+      "target_update": 100
+    },
+    "seed": 0,
+    "seconds": 92.8
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 188.2,
+    "last100_mean": 223.3,
+    "last100_std": 60.33,
+    "best_window10": 320.1,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.001,
+      "batch_size": 128,
+      "target_update": 200
+    },
+    "seed": 0,
+    "seconds": 61.4
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 315.8,
+    "last100_mean": 193.23,
+    "last100_std": 181.96,
+    "best_window10": 365.1,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.01,
+      "batch_size": 32,
+      "target_update": 50
+    },
+    "seed": 0,
+    "seconds": 51.2
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 88.8,
+    "last100_mean": 162.23,
+    "last100_std": 178.51,
+    "best_window10": 458.2,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.01,
+      "batch_size": 32,
+      "target_update": 100
+    },
+    "seed": 0,
+    "seconds": 44.3
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 68.8,
+    "last100_mean": 51.18,
+    "last100_std": 50.62,
+    "best_window10": 141.4,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.01,
+      "batch_size": 32,
+      "target_update": 200
+    },
+    "seed": 0,
+    "seconds": 14.1
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 145.9,
+    "last100_mean": 225.63,
+    "last100_std": 192.27,
+    "best_window10": 491.3,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.01,
+      "batch_size": 64,
+      "target_update": 50
+    },
+    "seed": 0,
+    "seconds": 47.4
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 267.2,
+    "last100_mean": 177.34,
+    "last100_std": 163.73,
+    "best_window10": 403.2,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.01,
+      "batch_size": 64,
+      "target_update": 100
+    },
+    "seed": 0,
+    "seconds": 42.2
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 138.2,
+    "last100_mean": 180.82,
+    "last100_std": 149.98,
+    "best_window10": 316.4,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.01,
+      "batch_size": 64,
+      "target_update": 200
+    },
+    "seed": 0,
+    "seconds": 32.9
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 187.4,
+    "last100_mean": 276.52,
+    "last100_std": 188.76,
+    "best_window10": 464.7,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.01,
+      "batch_size": 128,
+      "target_update": 50
+    },
+    "seed": 0,
+    "seconds": 63.8
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 254.1,
+    "last100_mean": 272.49,
+    "last100_std": 166.22,
+    "best_window10": 460.9,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.01,
+      "batch_size": 128,
+      "target_update": 100
+    },
+    "seed": 0,
+    "seconds": 56.8
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 322.9,
+    "last100_mean": 130.13,
+    "last100_std": 117.12,
+    "best_window10": 322.9,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.01,
+      "batch_size": 128,
+      "target_update": 200
+    },
+    "seed": 0,
+    "seconds": 30.5
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 31.6,
+    "last100_mean": 67.2,
+    "last100_std": 67.12,
+    "best_window10": 148.2,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.1,
+      "batch_size": 32,
+      "target_update": 50
+    },
+    "seed": 0,
+    "seconds": 16.9
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 12.3,
+    "last100_mean": 11.24,
+    "last100_std": 3.84,
+    "best_window10": 19.2,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.1,
+      "batch_size": 32,
+      "target_update": 100
+    },
+    "seed": 0,
+    "seconds": 5.1
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 10.1,
+    "last100_mean": 12.92,
+    "last100_std": 5.96,
+    "best_window10": 29.2,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.1,
+      "batch_size": 32,
+      "target_update": 200
+    },
+    "seed": 0,
+    "seconds": 5.5
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 11.6,
+    "last100_mean": 31.58,
+    "last100_std": 36.46,
+    "best_window10": 144.6,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.1,
+      "batch_size": 64,
+      "target_update": 50
+    },
+    "seed": 0,
+    "seconds": 15.4
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 72.3,
+    "last100_mean": 26.84,
+    "last100_std": 28.8,
+    "best_window10": 72.3,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.1,
+      "batch_size": 64,
+      "target_update": 100
+    },
+    "seed": 0,
+    "seconds": 7.5
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 14.8,
+    "last100_mean": 17.35,
+    "last100_std": 10.35,
+    "best_window10": 29.3,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.1,
+      "batch_size": 64,
+      "target_update": 200
+    },
+    "seed": 0,
+    "seconds": 6.6
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 75.0,
+    "last100_mean": 81.67,
+    "last100_std": 75.39,
+    "best_window10": 165.1,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.1,
+      "batch_size": 128,
+      "target_update": 50
+    },
+    "seed": 0,
+    "seconds": 18.8
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 25.6,
+    "last100_mean": 98.72,
+    "last100_std": 68.84,
+    "best_window10": 218.7,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.1,
+      "batch_size": 128,
+      "target_update": 100
+    },
+    "seed": 0,
+    "seconds": 19.8
+  },
+  {
+    "n_episodes": 200,
+    "last10_mean": 70.8,
+    "last100_mean": 109.15,
+    "last100_std": 88.65,
+    "best_window10": 267.9,
+    "solved_episode": null,
+    "config": {
+      "lr": 0.1,
+      "batch_size": 128,
+      "target_update": 200
+    },
+    "seed": 0,
+    "seconds": 14.6
+  }
+]

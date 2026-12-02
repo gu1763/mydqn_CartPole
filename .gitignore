@@ -1,0 +1,25 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- 虚拟环境（几百 MB，绝对不能提交）---
+.venv/
+.venv-1/
+venv/
+env/
+
+# --- 编辑器 / 系统 ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- 实验日志（27 组网格搜索的原始输出，太碎，不需要进版本库）---
+results/grid_logs/
+results/verify_logs/
+
+# 说明：results/*.pth 和 *.gif 是故意提交的
+# - .pth 只有 ~300KB，别人 clone 下来可以直接复现 demo
+# - .gif 用于 README 里的效果展示
